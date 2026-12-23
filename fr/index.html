@@ -45,11 +45,11 @@
 
 <header class="topbar">
   <div class="wrap topbar-inner">
-    <a class="brand" href="index.html"><img src="../icon.png" alt="">Balcony Bloom</a>
+    <a class="brand" href="index.html"><img src="../icon.png" alt=""><span class="brand-name">Balcony Bloom</span></a>
     <div class="topbar-end">
       <nav class="topnav">
         <a href="#features">Fonctionnalités</a>
-        <a href="#devices">Appareils</a>
+        <a href="#whats-new">Nouveautés</a>
         <a href="#requirements">Configuration</a>
         <a href="support.html">Assistance</a>
       </nav>
@@ -73,6 +73,7 @@
         <li><a href="../pl/index.html" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li>
         </ul>
       </details>
+      <a class="get-btn" href="https://apps.apple.com/app/id6823035711" rel="noopener"><span class="get-long">Télécharger</span><span class="get-short">App Store</span></a>
     </div>
   </div>
 </header>
@@ -81,6 +82,7 @@
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="hero-text">
+        <a class="new-badge" href="#whats-new"><span>Nouveau dans la 1.5</span>Sous le ciel étoilé <span aria-hidden="true">→</span></a>
         <p class="eyebrow">Pour iPhone et iPad</p>
         <h1>Un jardin de balcon douillet qui pousse pendant ton absence.</h1>
         <p class="lead">Plante des herbes, des fleurs et des fruits, décore ton balcon, suis les saisons et accueille des visiteurs à plumes et à poils. Un peu de calme chaque jour.</p>
@@ -94,7 +96,9 @@
       </div>
       <div class="hero-art" aria-hidden="true">
         <img class="art-ipad" src="../img/fr/ipad-balcony.jpg" alt="" width="1100" height="1466">
-        <img class="art-phone" src="../img/fr/iphone-night.jpg" alt="" width="660" height="1434">
+        <video class="art-phone" id="gameplay" muted loop playsinline preload="none" poster="../img/gameplay-poster.jpg" width="540" height="1170" aria-label="Vidéo de jeu : planter, arroser et récolter sur un balcon d&#x27;été">
+          <source src="../img/gameplay.mp4" type="video/mp4">
+        </video>
       </div>
     </div>
   </section>
@@ -113,6 +117,49 @@
     <div class="wrap">
       <h2 class="section-title">Petit balcon, mille choses à faire pousser</h2>
       <p class="section-lead">Tout pour un rituel quotidien apaisant, et rien qui te presse.</p>
+      <div class="tour">
+        <article class="tour-row">
+          <img src="../img/fr/tour-guests.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7h.01"/><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.3-2.3L2 20"/><path d="m20 7 2 .5-2 .5"/></svg>
+            <h3>Rencontre tes visiteurs</h3>
+            <p>Papillons, abeilles, un hibou, un écureuil et les chats des voisins passent te voir. Découvre ce que chacun aime ; un chat pourrait même s'installer.</p>
+          </div>
+        </article>
+        <article class="tour-row">
+          <img src="../img/fr/tour-town.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v10h16V10"/><path d="M3 10l2-6h14l2 6"/><path d="M3 10c0 1.4 1 2.5 2.25 2.5S7.5 11.4 7.5 10c0 1.4 1 2.5 2.25 2.5S12 11.4 12 10c0 1.4 1 2.5 2.25 2.5S16.5 11.4 16.5 10c0 1.4 1 2.5 2.25 2.5S21 11.4 21 10"/><path d="M10 20v-4h4v4"/></svg>
+            <h3>Une ville à explorer</h3>
+            <p>Descends dans la rue au pied de ton immeuble. <strong>Jardinerie</strong>, <strong>Magasin de meubles</strong>, <strong>Marché</strong> et <strong>Café</strong> ouvrent au fil du jeu, avec de nouvelles plantes, de nouveaux meubles et des invités à débloquer avec des pièces, et des demandes des voisins.</p>
+          </div>
+        </article>
+        <article class="tour-row">
+          <img src="../img/fr/tour-makeover.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3.5l6 6-8.5 8.5-6-6Z"/><path d="M6 12l-1.5 1.5a2 2 0 0 0 0 2.8l3.2 3.2a2 2 0 0 0 2.8 0L12 18"/><path d="M9.5 8.5l6 6"/></svg>
+            <h3>Fais-le à ton idée</h3>
+            <p>Peins le mur du fond, choisis une nouvelle porte ou fenêtre, et donne à ton immeuble sa couleur, son toit, ses stores, ses jardinières et ses guirlandes. La <strong>Droguerie</strong> en ville propose cinq packs, et tu peux enregistrer un look pour l'utiliser sur un autre balcon.</p>
+          </div>
+        </article>
+        <article class="tour-row">
+          <img src="../img/fr/tour-rooftop.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 9.5V20h14V9.5"/><path d="M9 20v-5h6v5"/><path d="M8 4.5V3M16 4.5V3"/><path d="M6.5 6.5 5 5M17.5 6.5 19 5"/></svg>
+            <h3>Une terrasse sur le toit</h3>
+            <p>Quand un immeuble a cinq étages, construis une grande terrasse ensoleillée sur le toit, avec réservoir d'eau, pergola, ruches et martinets qui tournoient au-dessus.</p>
+          </div>
+        </article>
+        <article class="tour-row">
+          <img src="../img/fr/tour-night.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14.5A7.5 7.5 0 1 1 9.5 5a6 6 0 0 0 9.5 9.5Z"/><path d="M17 3v3"/><path d="M15.5 4.5h3"/></svg>
+            <h3>Sous le ciel étoilé</h3>
+            <p>Touche une étoile filante pour faire un vœu, et guette la pluie d'étoiles filantes à la fin de l'été. Avec un <strong>Télescope en laiton</strong>, trouve douze constellations pour la page <strong>Ciel nocturne</strong> de ton album. Trois packs de nuit en ville apportent le <strong>Jardin au clair de lune</strong>, la déco <strong>Lumière d&#x27;étoiles</strong> et les <strong>Visiteurs de la nuit</strong> : des lucioles, un papillon lune et une chauve-souris.</p>
+          </div>
+        </article>
+      </div>
+      <h3 class="more-title">Et encore plus</h3>
       <div class="feature-grid">
         <article class="feature">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20v-8"/><path d="M12 12c0-4 3-7 8-7 0 5-3 7-8 7Z"/><path d="M12 14c0-3-2.5-5-7-5 0 4 2.5 5 7 5Z"/></svg>
@@ -128,11 +175,6 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3"/><path d="M2 12a2 2 0 0 1 4 0v2h12v-2a2 2 0 0 1 4 0v5H2Z"/><path d="M5 17v2M19 17v2"/></svg>
           <h3>Décore à ta façon</h3>
           <p>Place meubles et déco sur une grille, puis passe à un platelage en bois, du marbre ou une mosaïque et une nouvelle rambarde.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7h.01"/><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.3-2.3L2 20"/><path d="m20 7 2 .5-2 .5"/></svg>
-          <h3>Rencontre tes visiteurs</h3>
-          <p>Papillons, abeilles, un hibou, un écureuil et les chats des voisins passent te voir. Découvre ce que chacun aime ; un chat pourrait même s'installer.</p>
         </article>
         <article class="feature">
           <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="13" rx="4.5" ry="6"/><path d="M7.6 11.5h8.8M7.6 15h8.8"/><path d="M10 7.5C8 4 4.5 4.5 4.5 7s3 3 5.6 2M14 7.5c2-3.5 5.5-3 5.5-.5s-3 3-5.6 2"/></svg>
@@ -158,36 +200,6 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="8" height="13" rx="1"/><rect x="13" y="4" width="8" height="17" rx="1"/><path d="M6 12h2M6 16h2M16 8h2M16 12h2M16 16h2"/></svg>
           <h3>Tout un quartier</h3>
           <p>Économise pour jusqu'à trois appartements de plus, chacun un nouvel immeuble à remplir, et range-les dans l'ordre que tu veux. Donne à chaque étage son style de pots et gagne des bords argentés et dorés.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v10h16V10"/><path d="M3 10l2-6h14l2 6"/><path d="M3 10c0 1.4 1 2.5 2.25 2.5S7.5 11.4 7.5 10c0 1.4 1 2.5 2.25 2.5S12 11.4 12 10c0 1.4 1 2.5 2.25 2.5S16.5 11.4 16.5 10c0 1.4 1 2.5 2.25 2.5S21 11.4 21 10"/><path d="M10 20v-4h4v4"/></svg>
-          <h3>Une ville à explorer</h3>
-          <p>Descends dans la rue au pied de ton immeuble. <strong>Jardinerie</strong>, <strong>Magasin de meubles</strong>, <strong>Marché</strong> et <strong>Café</strong> ouvrent au fil du jeu, avec de nouvelles plantes, de nouveaux meubles et des invités à débloquer avec des pièces, et des demandes des voisins.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3.5l6 6-8.5 8.5-6-6Z"/><path d="M6 12l-1.5 1.5a2 2 0 0 0 0 2.8l3.2 3.2a2 2 0 0 0 2.8 0L12 18"/><path d="M9.5 8.5l6 6"/></svg>
-          <h3>Fais-le à ton idée</h3>
-          <p>Peins le mur du fond, choisis une nouvelle porte ou fenêtre, et donne à ton immeuble sa couleur, son toit, ses stores, ses jardinières et ses guirlandes. La <strong>Droguerie</strong> en ville propose cinq packs, et tu peux enregistrer un look pour l'utiliser sur un autre balcon.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 9.5V20h14V9.5"/><path d="M9 20v-5h6v5"/><path d="M8 4.5V3M16 4.5V3"/><path d="M6.5 6.5 5 5M17.5 6.5 19 5"/></svg>
-          <h3>Une terrasse sur le toit</h3>
-          <p>Quand un immeuble a cinq étages, construis une grande terrasse ensoleillée sur le toit, avec réservoir d'eau, pergola, ruches et martinets qui tournoient au-dessus.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14.5A7.5 7.5 0 1 1 9.5 5a6 6 0 0 0 9.5 9.5Z"/><path d="M17 3v3"/><path d="M15.5 4.5h3"/></svg>
-          <h3>Sous le ciel étoilé</h3>
-          <p>Touche une étoile filante pour faire un vœu, et guette la pluie d'étoiles filantes à la fin de l'été. Avec un <strong>Télescope en laiton</strong>, trouve douze constellations pour la page <strong>Ciel nocturne</strong> de ton album. Trois packs de nuit en ville apportent le <strong>Jardin au clair de lune</strong>, la déco <strong>Lumière d&#x27;étoiles</strong> et les <strong>Visiteurs de la nuit</strong> : des lucioles, un papillon lune et une chauve-souris.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12.0" cy="4.8" r="2.1"/><circle cx="15.0" cy="7.0" r="2.1"/><circle cx="13.9" cy="10.6" r="2.1"/><circle cx="10.1" cy="10.6" r="2.1"/><circle cx="9.0" cy="7.0" r="2.1"/><circle cx="12" cy="8" r="1.2"/><path d="M12 12.5V21"/><path d="M12 18c0-2 1.6-3.5 4-3.5 0 2-1.6 3.5-4 3.5Z"/></svg>
-          <h3><strong>Pack Floraison</strong></h3>
-          <p>Un achat facultatif qui soutient le jeu : des plantes rares, un coin serre, de nouveaux carrelages, une rambarde, des pots et une famille de roitelets. Tout le reste est gratuit, et les pièces ne sont jamais en vente.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M3 21h14"/><path d="M8 3c-.8 1 .8 2 0 3M12 3c-.8 1 .8 2 0 3"/></svg>
-          <h3><strong>Pack Jardin de thé</strong></h3>
-          <p>Un deuxième pack facultatif : un érable du Japon, de la mousse et des azalées, une lanterne de pierre, une fontaine en bambou, une table à thé basse, du gravier ratissé et un couple de grues à l'aube.</p>
         </article>
         <article class="feature">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9.5" r="3.2"/><path d="M5.5 8.2h13"/><path d="M8.6 8.2a3.4 3.4 0 0 1 6.8 0"/><path d="M5.5 20c0-3.6 2.8-5.8 6.5-5.8s6.5 2.2 6.5 5.8"/></svg>
@@ -216,6 +228,51 @@
     </div>
   </section>
 
+  <section id="packs" class="section alt">
+    <div class="wrap">
+      <h2 class="section-title">Packs facultatifs</h2>
+      <p class="section-lead">Tout le jeu est gratuit. Deux packs facultatifs, à acheter une seule fois, ajoutent de quoi faire pousser et soutiennent le jeu.</p>
+      <div class="pack-grid">
+        <article class="pack">
+          <img src="../img/pack-bloom.jpg" alt="" loading="lazy" width="900" height="900">
+          <div class="pack-text">
+            <h3><strong>Pack Floraison</strong></h3>
+            <p class="pack-once">Achat unique · US$2.99</p>
+            <p>Un achat facultatif qui soutient le jeu : des plantes rares, un coin serre, de nouveaux carrelages, une rambarde, des pots et une famille de roitelets. Tout le reste est gratuit, et les pièces ne sont jamais en vente.</p>
+          </div>
+        </article>
+        <article class="pack">
+          <img src="../img/pack-tea.jpg" alt="" loading="lazy" width="900" height="900">
+          <div class="pack-text">
+            <h3><strong>Pack Jardin de thé</strong></h3>
+            <p class="pack-once">Achat unique · US$2.99</p>
+            <p>Un deuxième pack facultatif : un érable du Japon, de la mousse et des azalées, une lanterne de pierre, une fontaine en bambou, une table à thé basse, du gravier ratissé et un couple de grues à l'aube.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="whats-new" class="section">
+    <div class="wrap news">
+      <div class="news-head">
+        <p class="eyebrow">Nouveautés</p>
+        <h2>Sous le ciel étoilé</h2>
+        <p class="news-version">Version 1.5</p>
+        <a class="follow" href="https://www.instagram.com/balconybloomgame/" target="_blank" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.4" cy="6.6" r="1.1"/></svg>Suis-nous sur Instagram</a>
+      </div>
+      <ul class="news-list">
+        <li>Des étoiles filantes traversent les nuits claires. Touches-en une pour faire un vœu, et guette la pluie d'étoiles filantes à la fin de l'été.</li>
+        <li>Télescope en laiton : trouve douze constellations, trois par saison. Elles rejoignent une nouvelle page « Ciel nocturne » dans l'album.</li>
+        <li>Trois packs de nuit en ville : le Jardin au clair de lune, avec des fleurs qui s'ouvrent à la nuit tombée ; Lumière d'étoiles, avec des bocaux de lucioles et une lampe lune qui suit les phases de la lune ; et Visiteurs de la nuit : des lucioles, un papillon lune et une chauve-souris.</li>
+        <li>« Lumière d'étoiles », une berceuse de boîte à musique. Choisis-la dans les réglages.</li>
+        <li>Prochain moment du jardin : un compte à rebours facultatif jusqu'à la prochaine récolte, le prochain pot de miel ou la prochaine plante assoiffée, sur l'écran verrouillé et dans la Dynamic Island (iPhone). Active-le dans les réglages.</li>
+        <li>Un quatrième appartement, et tu peux maintenant réordonner tes appartements.</li>
+        <li>Trois nouveaux succès.</li>
+      </ul>
+    </div>
+  </section>
+
   <section id="devices" class="section">
     <div class="wrap">
       <h2 class="section-title">Conçu pour iPhone et iPad</h2>
@@ -224,10 +281,6 @@
         <figure class="device">
           <img src="../img/fr/ipad-balcony.jpg" alt="Balcony Bloom sur iPad" loading="lazy" width="1100" height="1466">
           <figcaption><strong>iPad</strong>Un balcon plus grand et plus de quartier.</figcaption>
-        </figure>
-        <figure class="device phone">
-          <img src="../img/fr/iphone-balcony.jpg" alt="Balcony Bloom sur iPhone" loading="lazy" width="660" height="1434">
-          <figcaption><strong>iPhone</strong>Tient en quelques minutes libres.</figcaption>
         </figure>
       </div>
       <div class="duo">
@@ -288,9 +341,28 @@
   </section>
 
   <section id="support" class="section">
-    <div class="wrap support-inner">
-      <h2 class="section-title">Des questions ou des idées ?</h2>
-      <p class="section-lead">Lis les <a href="support.html">questions fréquentes</a> ou <a href="https://github.com/ehcrea/balconybloom-site/issues">ouvre un ticket</a> pour signaler un bug ou proposer une idée.</p>
+    <div class="wrap faq-teaser">
+      <h2 class="section-title">Questions fréquentes</h2>
+      <div class="faq-list">
+        <details class="faq"><summary>Les plantes poussent-elles quand l'app est fermée ?</summary><p>Oui, jusqu'à une journée réelle. Une journée de jeu dure une heure réelle et une saison, trois heures.</p></details>
+        <details class="faq"><summary>Ma plante est brune. Est-elle morte ?</summary><p>Non. Les plantes ne meurent jamais. Une plante sans eau fane et arrête de pousser. Touche-la, puis touche <strong>Arroser</strong> ; elle se rétablira avec le temps.</p></details>
+        <details class="faq"><summary>Comment attirer des visiteurs ?</summary><p>Rends ton balcon douillet avec des meubles et de la déco. Chaque visiteur aime quelque chose de différent ; le <strong>Livre d&#x27;or</strong> donne un indice pour chaque visiteur pas encore rencontré.</p></details>
+        <details class="faq"><summary>Où ma progression est-elle enregistrée ?</summary><p>Sur votre appareil. Si la synchronisation iCloud est activée, aussi dans votre propre compte iCloud. Sans synchronisation, supprimer l'app supprime aussi votre balcon.</p></details>
+      </div>
+      <p class="section-lead"><a href="support.html">Voir toutes les questions →</a></p>
+      <p class="section-lead small">Lis les <a href="support.html">questions fréquentes</a> ou <a href="https://github.com/ehcrea/balconybloom-site/issues">ouvre un ticket</a> pour signaler un bug ou proposer une idée.</p>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap cta-inner">
+      <img src="../icon.png" alt="" width="96" height="96">
+      <h2>Fais fleurir ton balcon</h2>
+      <p>Gratuit sur l'App Store pour iPhone et iPad. Sans pub, sans compte, sans stress.</p>
+      <a class="store-btn" href="https://apps.apple.com/app/id6823035711" rel="noopener" aria-label="Télécharge-le sur l' App Store">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.6 2.18-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.41 1.2-2.47-.03-.01-2.3-.88-2.28-3.52zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.93.58-2.55 1.31-.56.64-1.05 1.68-.92 2.67.97.08 1.96-.49 2.57-1.22z"/></svg>
+        <span><small>Télécharge-le sur l'</small>App Store</span>
+      </a>
     </div>
   </section>
 </main>
@@ -315,6 +387,14 @@
   document.querySelectorAll('.lang-menu a').forEach(function (a) {
     a.addEventListener('click', function () { try { localStorage.setItem('balconybloom-lang', a.dataset.lang); } catch (e) {} });
   });
+</script>
+<script>
+  (function () {
+    var v = document.getElementById('gameplay');
+    if (!v || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    v.preload = 'auto'; v.autoplay = true;
+    var p = v.play(); if (p && p.catch) p.catch(function () {});
+  })();
 </script>
 </body>
 </html>

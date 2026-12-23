@@ -45,11 +45,11 @@
 
 <header class="topbar">
   <div class="wrap topbar-inner">
-    <a class="brand" href="index.html"><img src="../icon.png" alt="">Balcony Bloom</a>
+    <a class="brand" href="index.html"><img src="../icon.png" alt=""><span class="brand-name">Balcony Bloom</span></a>
     <div class="topbar-end">
       <nav class="topnav">
         <a href="#features">特長</a>
-        <a href="#devices">デバイス</a>
+        <a href="#whats-new">新着情報</a>
         <a href="#requirements">動作環境</a>
         <a href="support.html">サポート</a>
       </nav>
@@ -73,6 +73,7 @@
         <li><a href="../pl/index.html" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li>
         </ul>
       </details>
+      <a class="get-btn" href="https://apps.apple.com/app/id6823035711" rel="noopener"><span class="get-long">ダウンロード</span><span class="get-short">App Store</span></a>
     </div>
   </div>
 </header>
@@ -81,6 +82,7 @@
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="hero-text">
+        <a class="new-badge" href="#whats-new"><span>バージョン1.5の新機能</span>夜空の下で <span aria-hidden="true">→</span></a>
         <p class="eyebrow">iPhone・iPad対応</p>
         <h1>留守のあいだも育つ、居心地のいいバルコニーガーデン。</h1>
         <p class="lead">ハーブや花、果物を植えて、バルコニーを飾り、季節の移ろいを楽しみ、羽やふわふわのお客さんを迎えよう。毎日にちょっとした癒やしを。</p>
@@ -94,7 +96,9 @@
       </div>
       <div class="hero-art" aria-hidden="true">
         <img class="art-ipad" src="../img/ja/ipad-balcony.jpg" alt="" width="1100" height="1466">
-        <img class="art-phone" src="../img/ja/iphone-night.jpg" alt="" width="660" height="1434">
+        <video class="art-phone" id="gameplay" muted loop playsinline preload="none" poster="../img/gameplay-poster.jpg" width="540" height="1170" aria-label="ゲーム映像：夏のベランダで植えて、水をやり、収穫する">
+          <source src="../img/gameplay.mp4" type="video/mp4">
+        </video>
       </div>
     </div>
   </section>
@@ -113,6 +117,49 @@
     <div class="wrap">
       <h2 class="section-title">小さなバルコニー、育てる楽しみいっぱい</h2>
       <p class="section-lead">毎日のんびり続けられることだけを詰めこみました。急かすものはありません。</p>
+      <div class="tour">
+        <article class="tour-row">
+          <img src="../img/ja/tour-guests.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7h.01"/><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.3-2.3L2 20"/><path d="m20 7 2 .5-2 .5"/></svg>
+            <h3>お客さんに会う</h3>
+            <p>チョウやミツバチ、フクロウ、リス、ご近所のネコが遊びに来ます。それぞれの好きなものを見つければ、ネコが住みつくかも。</p>
+          </div>
+        </article>
+        <article class="tour-row">
+          <img src="../img/ja/tour-town.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v10h16V10"/><path d="M3 10l2-6h14l2 6"/><path d="M3 10c0 1.4 1 2.5 2.25 2.5S7.5 11.4 7.5 10c0 1.4 1 2.5 2.25 2.5S12 11.4 12 10c0 1.4 1 2.5 2.25 2.5S16.5 11.4 16.5 10c0 1.4 1 2.5 2.25 2.5S21 11.4 21 10"/><path d="M10 20v-4h4v4"/></svg>
+            <h3>歩いて楽しい町</h3>
+            <p>建物の下の通りへおりてみましょう。<strong>園芸店</strong>、<strong>家具店</strong>、<strong>市場</strong>、<strong>カフェ</strong>が遊ぶほどに開き、コインで新しい植物や家具、お客さんを解放できます。ご近所さんのお願いも届きます。</p>
+          </div>
+        </article>
+        <article class="tour-row">
+          <img src="../img/ja/tour-makeover.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3.5l6 6-8.5 8.5-6-6Z"/><path d="M6 12l-1.5 1.5a2 2 0 0 0 0 2.8l3.2 3.2a2 2 0 0 0 2.8 0L12 18"/><path d="M9.5 8.5l6 6"/></svg>
+            <h3>自分らしく</h3>
+            <p>奥の壁を塗りかえ、ドアや窓を選び、建物にも好きな色、屋根、オーニング、ウィンドウボックス、ストリングライトを。町の<strong>ペンキ屋</strong>には5つのパックがあり、スタイルを保存してほかのバルコニーにも使えます。</p>
+          </div>
+        </article>
+        <article class="tour-row">
+          <img src="../img/ja/tour-rooftop.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 9.5V20h14V9.5"/><path d="M9 20v-5h6v5"/><path d="M8 4.5V3M16 4.5V3"/><path d="M6.5 6.5 5 5M17.5 6.5 19 5"/></svg>
+            <h3>屋上テラス</h3>
+            <p>建物が5階建てになったら、てっぺんに日当たりのいい広い屋上テラスを。貯水タンクやパーゴラ、巣箱があり、空にはアマツバメが舞います。</p>
+          </div>
+        </article>
+        <article class="tour-row">
+          <img src="../img/ja/tour-night.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14.5A7.5 7.5 0 1 1 9.5 5a6 6 0 0 0 9.5 9.5Z"/><path d="M17 3v3"/><path d="M15.5 4.5h3"/></svg>
+            <h3>夜空の下で</h3>
+            <p>流れ星をタップして願いごとをしよう。夏の終わりには流星群も。<strong>真ちゅうの望遠鏡</strong>を置けば、アルバムの「<strong>夜空</strong>」ページに12の星座を集められます。町の3つの夜のパックで、<strong>月あかりの庭</strong>、<strong>星あかり</strong>の飾り、そして<strong>夜のお客さん</strong>（ホタル、オオミズアオ、コウモリ）がやってきます。</p>
+          </div>
+        </article>
+      </div>
+      <h3 class="more-title">ほかにもいろいろ</h3>
       <div class="feature-grid">
         <article class="feature">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20v-8"/><path d="M12 12c0-4 3-7 8-7 0 5-3 7-8 7Z"/><path d="M12 14c0-3-2.5-5-7-5 0 4 2.5 5 7 5Z"/></svg>
@@ -128,11 +175,6 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3"/><path d="M2 12a2 2 0 0 1 4 0v2h12v-2a2 2 0 0 1 4 0v5H2Z"/><path d="M5 17v2M19 17v2"/></svg>
           <h3>好きなように飾る</h3>
           <p>家具や飾りをマス目に置き、床をウッドデッキや大理石、モザイクに、手すりも新しいものに替えられます。</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7h.01"/><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.3-2.3L2 20"/><path d="m20 7 2 .5-2 .5"/></svg>
-          <h3>お客さんに会う</h3>
-          <p>チョウやミツバチ、フクロウ、リス、ご近所のネコが遊びに来ます。それぞれの好きなものを見つければ、ネコが住みつくかも。</p>
         </article>
         <article class="feature">
           <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="13" rx="4.5" ry="6"/><path d="M7.6 11.5h8.8M7.6 15h8.8"/><path d="M10 7.5C8 4 4.5 4.5 4.5 7s3 3 5.6 2M14 7.5c2-3.5 5.5-3 5.5-.5s-3 3-5.6 2"/></svg>
@@ -158,36 +200,6 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="8" height="13" rx="1"/><rect x="13" y="4" width="8" height="17" rx="1"/><path d="M6 12h2M6 16h2M16 8h2M16 12h2M16 16h2"/></svg>
           <h3>ご近所まるごと</h3>
           <p>コインを貯めて、さらに最大3つの部屋へ。どれも植物で満たせる新しい建物で、並び順も自由に変えられます。階ごとに鉢のスタイルを選び、銀や金のふちを手に入れよう。</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v10h16V10"/><path d="M3 10l2-6h14l2 6"/><path d="M3 10c0 1.4 1 2.5 2.25 2.5S7.5 11.4 7.5 10c0 1.4 1 2.5 2.25 2.5S12 11.4 12 10c0 1.4 1 2.5 2.25 2.5S16.5 11.4 16.5 10c0 1.4 1 2.5 2.25 2.5S21 11.4 21 10"/><path d="M10 20v-4h4v4"/></svg>
-          <h3>歩いて楽しい町</h3>
-          <p>建物の下の通りへおりてみましょう。<strong>園芸店</strong>、<strong>家具店</strong>、<strong>市場</strong>、<strong>カフェ</strong>が遊ぶほどに開き、コインで新しい植物や家具、お客さんを解放できます。ご近所さんのお願いも届きます。</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3.5l6 6-8.5 8.5-6-6Z"/><path d="M6 12l-1.5 1.5a2 2 0 0 0 0 2.8l3.2 3.2a2 2 0 0 0 2.8 0L12 18"/><path d="M9.5 8.5l6 6"/></svg>
-          <h3>自分らしく</h3>
-          <p>奥の壁を塗りかえ、ドアや窓を選び、建物にも好きな色、屋根、オーニング、ウィンドウボックス、ストリングライトを。町の<strong>ペンキ屋</strong>には5つのパックがあり、スタイルを保存してほかのバルコニーにも使えます。</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 9.5V20h14V9.5"/><path d="M9 20v-5h6v5"/><path d="M8 4.5V3M16 4.5V3"/><path d="M6.5 6.5 5 5M17.5 6.5 19 5"/></svg>
-          <h3>屋上テラス</h3>
-          <p>建物が5階建てになったら、てっぺんに日当たりのいい広い屋上テラスを。貯水タンクやパーゴラ、巣箱があり、空にはアマツバメが舞います。</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14.5A7.5 7.5 0 1 1 9.5 5a6 6 0 0 0 9.5 9.5Z"/><path d="M17 3v3"/><path d="M15.5 4.5h3"/></svg>
-          <h3>夜空の下で</h3>
-          <p>流れ星をタップして願いごとをしよう。夏の終わりには流星群も。<strong>真ちゅうの望遠鏡</strong>を置けば、アルバムの「<strong>夜空</strong>」ページに12の星座を集められます。町の3つの夜のパックで、<strong>月あかりの庭</strong>、<strong>星あかり</strong>の飾り、そして<strong>夜のお客さん</strong>（ホタル、オオミズアオ、コウモリ）がやってきます。</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12.0" cy="4.8" r="2.1"/><circle cx="15.0" cy="7.0" r="2.1"/><circle cx="13.9" cy="10.6" r="2.1"/><circle cx="10.1" cy="10.6" r="2.1"/><circle cx="9.0" cy="7.0" r="2.1"/><circle cx="12" cy="8" r="1.2"/><path d="M12 12.5V21"/><path d="M12 18c0-2 1.6-3.5 4-3.5 0 2-1.6 3.5-4 3.5Z"/></svg>
-          <h3><strong>ブルームパック</strong></h3>
-          <p>ゲームを応援できる、任意の買い切りアイテムです。めずらしい植物、温室コーナー、新しいタイルや手すり、鉢、そしてミソサザイの家族。ほかはすべて無料で、コインの販売はありません。</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M3 21h14"/><path d="M8 3c-.8 1 .8 2 0 3M12 3c-.8 1 .8 2 0 3"/></svg>
-          <h3><strong>茶庭パック</strong></h3>
-          <p>2つ目の追加パック:イロハモミジ、苔とツツジ、石灯籠、竹の筧、低い茶卓、砂紋の庭、そして夜明けに訪れるつがいのタンチョウ。</p>
         </article>
         <article class="feature">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9.5" r="3.2"/><path d="M5.5 8.2h13"/><path d="M8.6 8.2a3.4 3.4 0 0 1 6.8 0"/><path d="M5.5 20c0-3.6 2.8-5.8 6.5-5.8s6.5 2.2 6.5 5.8"/></svg>
@@ -216,6 +228,51 @@
     </div>
   </section>
 
+  <section id="packs" class="section alt">
+    <div class="wrap">
+      <h2 class="section-title">追加パック（任意）</h2>
+      <p class="section-lead">ゲームはすべて無料で遊べます。買い切りの追加パック2つで育てるものが増え、開発の応援にもなります。</p>
+      <div class="pack-grid">
+        <article class="pack">
+          <img src="../img/pack-bloom.jpg" alt="" loading="lazy" width="900" height="900">
+          <div class="pack-text">
+            <h3><strong>ブルームパック</strong></h3>
+            <p class="pack-once">買い切り · US$2.99</p>
+            <p>ゲームを応援できる、任意の買い切りアイテムです。めずらしい植物、温室コーナー、新しいタイルや手すり、鉢、そしてミソサザイの家族。ほかはすべて無料で、コインの販売はありません。</p>
+          </div>
+        </article>
+        <article class="pack">
+          <img src="../img/pack-tea.jpg" alt="" loading="lazy" width="900" height="900">
+          <div class="pack-text">
+            <h3><strong>茶庭パック</strong></h3>
+            <p class="pack-once">買い切り · US$2.99</p>
+            <p>2つ目の追加パック:イロハモミジ、苔とツツジ、石灯籠、竹の筧、低い茶卓、砂紋の庭、そして夜明けに訪れるつがいのタンチョウ。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="whats-new" class="section">
+    <div class="wrap news">
+      <div class="news-head">
+        <p class="eyebrow">新着情報</p>
+        <h2>夜空の下で</h2>
+        <p class="news-version">バージョン1.5</p>
+        <a class="follow" href="https://www.instagram.com/balconybloomgame/" target="_blank" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.4" cy="6.6" r="1.1"/></svg>Instagramをフォロー</a>
+      </div>
+      <ul class="news-list">
+        <li>晴れた夜には流れ星が流れます。タップして願いごとを。夏の終わりには流星群も。</li>
+        <li>真ちゅうの望遠鏡:季節ごとに3つ、全部で12の星座を探しましょう。見つけた星座はアルバムの新しいページ「夜空」に。</li>
+        <li>街に夜のパックが3つ:暗くなると花ひらく「月あかりの庭」、ホタルの瓶と月の満ち欠けに合わせて形を変える月のランプの「星あかり」、そしてホタル、オオミズアオ、コウモリがやってくる「夜のお客さん」。</li>
+        <li>「星あかり」:オルゴールの子守歌。設定で選べます。</li>
+        <li>次のガーデンタイム:次の収穫、はちみつ、水やりまでのカウントダウンを、ロック画面とDynamic Islandに表示できます(iPhone)。設定でオンにしてください。</li>
+        <li>4つ目の部屋が登場。部屋の並べ替えもできるようになりました。</li>
+        <li>新しい達成項目が3つ。</li>
+      </ul>
+    </div>
+  </section>
+
   <section id="devices" class="section">
     <div class="wrap">
       <h2 class="section-title">iPhoneとiPadのために</h2>
@@ -224,10 +281,6 @@
         <figure class="device">
           <img src="../img/ja/ipad-balcony.jpg" alt="iPadで遊ぶBalcony Bloom" loading="lazy" width="1100" height="1466">
           <figcaption><strong>iPad</strong>広いバルコニーと、広がる街並み。</figcaption>
-        </figure>
-        <figure class="device phone">
-          <img src="../img/ja/iphone-balcony.jpg" alt="iPhoneで遊ぶBalcony Bloom" loading="lazy" width="660" height="1434">
-          <figcaption><strong>iPhone</strong>ちょっとしたすき間時間に。</figcaption>
         </figure>
       </div>
       <div class="duo">
@@ -288,9 +341,28 @@
   </section>
 
   <section id="support" class="section">
-    <div class="wrap support-inner">
-      <h2 class="section-title">質問やアイデアは?</h2>
-      <p class="section-lead"><a href="support.html">よくある質問</a>を読むか、不具合の報告やアイデアの提案は<a href="https://github.com/ehcrea/balconybloom-site/issues">Issueを作成</a>してください。</p>
+    <div class="wrap faq-teaser">
+      <h2 class="section-title">よくある質問</h2>
+      <div class="faq-list">
+        <details class="faq"><summary>アプリを閉じていても植物は育ちますか?</summary><p>はい、現実の1日分まで育ちます。ゲームの1日は現実の1時間、季節は3時間です。</p></details>
+        <details class="faq"><summary>植物が茶色になりました。枯れたのですか?</summary><p>いいえ。植物が枯れることはありません。水が切れるとしおれて成長が止まります。植物をタップして「<strong>水やり</strong>」をタップすれば、少しずつ回復します。</p></details>
+        <details class="faq"><summary>お客さんを呼ぶには?</summary><p>家具や飾りでバルコニーを居心地よくしましょう。お客さんによって好きなものが違います。「<strong>ゲストブック</strong>」に、まだ会っていないお客さんのヒントがあります。</p></details>
+        <details class="faq"><summary>進行状況はどこに保存されますか?</summary><p>端末内に保存されます。iCloud同期をオンにしている場合は、あなた自身のiCloudアカウントにも保存されます。同期がオフのときにアプリを削除すると、バルコニーも削除されます。</p></details>
+      </div>
+      <p class="section-lead"><a href="support.html">すべての質問を見る →</a></p>
+      <p class="section-lead small"><a href="support.html">よくある質問</a>を読むか、不具合の報告やアイデアの提案は<a href="https://github.com/ehcrea/balconybloom-site/issues">Issueを作成</a>してください。</p>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap cta-inner">
+      <img src="../icon.png" alt="" width="96" height="96">
+      <h2>ベランダに花を咲かせよう</h2>
+      <p>iPhone・iPad向けにApp Storeで無料。広告なし、アカウント不要、急かされません。</p>
+      <a class="store-btn" href="https://apps.apple.com/app/id6823035711" rel="noopener" aria-label="ダウンロード: App Store">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.6 2.18-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.41 1.2-2.47-.03-.01-2.3-.88-2.28-3.52zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.93.58-2.55 1.31-.56.64-1.05 1.68-.92 2.67.97.08 1.96-.49 2.57-1.22z"/></svg>
+        <span><small>ダウンロード:</small>App Store</span>
+      </a>
     </div>
   </section>
 </main>
@@ -315,6 +387,14 @@
   document.querySelectorAll('.lang-menu a').forEach(function (a) {
     a.addEventListener('click', function () { try { localStorage.setItem('balconybloom-lang', a.dataset.lang); } catch (e) {} });
   });
+</script>
+<script>
+  (function () {
+    var v = document.getElementById('gameplay');
+    if (!v || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    v.preload = 'auto'; v.autoplay = true;
+    var p = v.play(); if (p && p.catch) p.catch(function () {});
+  })();
 </script>
 </body>
 </html>

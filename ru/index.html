@@ -45,11 +45,11 @@
 
 <header class="topbar">
   <div class="wrap topbar-inner">
-    <a class="brand" href="index.html"><img src="../icon.png" alt="">Balcony Bloom</a>
+    <a class="brand" href="index.html"><img src="../icon.png" alt=""><span class="brand-name">Balcony Bloom</span></a>
     <div class="topbar-end">
       <nav class="topnav">
         <a href="#features">Возможности</a>
-        <a href="#devices">Устройства</a>
+        <a href="#whats-new">Что нового</a>
         <a href="#requirements">Требования</a>
         <a href="support.html">Поддержка</a>
       </nav>
@@ -73,6 +73,7 @@
         <li><a href="../pl/index.html" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li>
         </ul>
       </details>
+      <a class="get-btn" href="https://apps.apple.com/app/id6823035711" rel="noopener"><span class="get-long">Скачать</span><span class="get-short">App Store</span></a>
     </div>
   </div>
 </header>
@@ -81,6 +82,7 @@
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="hero-text">
+        <a class="new-badge" href="#whats-new"><span>Новое в версии 1.5</span>Под ночным небом <span aria-hidden="true">→</span></a>
         <p class="eyebrow">Для iPhone и iPad</p>
         <h1>Уютный сад на балконе, который растёт, пока тебя нет.</h1>
         <p class="lead">Сажай травы, цветы и ягоды, украшай балкон, следи за временами года и встречай пернатых и пушистых гостей. Немного покоя каждый день.</p>
@@ -94,7 +96,9 @@
       </div>
       <div class="hero-art" aria-hidden="true">
         <img class="art-ipad" src="../img/ru/ipad-balcony.jpg" alt="" width="1100" height="1466">
-        <img class="art-phone" src="../img/ru/iphone-night.jpg" alt="" width="660" height="1434">
+        <video class="art-phone" id="gameplay" muted loop playsinline preload="none" poster="../img/gameplay-poster.jpg" width="540" height="1170" aria-label="Видео игры: посадка, полив и сбор урожая на летнем балконе">
+          <source src="../img/gameplay.mp4" type="video/mp4">
+        </video>
       </div>
     </div>
   </section>
@@ -113,6 +117,49 @@
     <div class="wrap">
       <h2 class="section-title">Маленький балкон, много всего</h2>
       <p class="section-lead">Всё для спокойного ежедневного ритуала и ничего, что подгоняет.</p>
+      <div class="tour">
+        <article class="tour-row">
+          <img src="../img/ru/tour-guests.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7h.01"/><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.3-2.3L2 20"/><path d="m20 7 2 .5-2 .5"/></svg>
+            <h3>Встречай гостей</h3>
+            <p>Заглядывают бабочки, пчёлы, сова, белка и соседские кошки. Узнай, что любит каждый, — и, может быть, одна кошка у тебя поселится.</p>
+          </div>
+        </article>
+        <article class="tour-row">
+          <img src="../img/ru/tour-town.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v10h16V10"/><path d="M3 10l2-6h14l2 6"/><path d="M3 10c0 1.4 1 2.5 2.25 2.5S7.5 11.4 7.5 10c0 1.4 1 2.5 2.25 2.5S12 11.4 12 10c0 1.4 1 2.5 2.25 2.5S16.5 11.4 16.5 10c0 1.4 1 2.5 2.25 2.5S21 11.4 21 10"/><path d="M10 20v-4h4v4"/></svg>
+            <h3>Городок для прогулок</h3>
+            <p>Спуститесь на улицу под вашим домом. <strong>Питомник</strong>, <strong>Мебельный магазин</strong>, <strong>Рынок</strong> и <strong>Кафе</strong> открываются по ходу игры: там новые растения, мебель и гости за монеты, а ещё просьбы соседей.</p>
+          </div>
+        </article>
+        <article class="tour-row">
+          <img src="../img/ru/tour-makeover.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3.5l6 6-8.5 8.5-6-6Z"/><path d="M6 12l-1.5 1.5a2 2 0 0 0 0 2.8l3.2 3.2a2 2 0 0 0 2.8 0L12 18"/><path d="M9.5 8.5l6 6"/></svg>
+            <h3>Сделай по-своему</h3>
+            <p>Покрась заднюю стену, выбери новую дверь или окно и подбери для дома свой цвет, крышу, навесы, ящики для цветов и гирлянды. В городке есть <strong>Магазин красок</strong> с пятью наборами, а образ балкона можно сохранить и перенести на другой.</p>
+          </div>
+        </article>
+        <article class="tour-row">
+          <img src="../img/ru/tour-rooftop.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 9.5V20h14V9.5"/><path d="M9 20v-5h6v5"/><path d="M8 4.5V3M16 4.5V3"/><path d="M6.5 6.5 5 5M17.5 6.5 19 5"/></svg>
+            <h3>Терраса на крыше</h3>
+            <p>Когда в доме пять этажей, построй наверху большую солнечную террасу с баком для воды, перголой, ульями и стрижами, которые кружат над ней.</p>
+          </div>
+        </article>
+        <article class="tour-row">
+          <img src="../img/ru/tour-night.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14.5A7.5 7.5 0 1 1 9.5 5a6 6 0 0 0 9.5 9.5Z"/><path d="M17 3v3"/><path d="M15.5 4.5h3"/></svg>
+            <h3>Под ночным небом</h3>
+            <p>Нажми на падающую звезду, чтобы загадать желание, и не пропусти звездопад в конце лета. Поставь латунный телескоп — и найдёшь двенадцать созвездий для страницы «<strong>Ночное небо</strong>» в альбоме. Три ночных набора в городе: «<strong>Сад лунного света</strong>», декор «<strong>Звёздный свет</strong>» и «<strong>Ночные гости</strong>» — светлячки, ночная бабочка-луна и летучая мышь.</p>
+          </div>
+        </article>
+      </div>
+      <h3 class="more-title">И это ещё не всё</h3>
       <div class="feature-grid">
         <article class="feature">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20v-8"/><path d="M12 12c0-4 3-7 8-7 0 5-3 7-8 7Z"/><path d="M12 14c0-3-2.5-5-7-5 0 4 2.5 5 7 5Z"/></svg>
@@ -128,11 +175,6 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3"/><path d="M2 12a2 2 0 0 1 4 0v2h12v-2a2 2 0 0 1 4 0v5H2Z"/><path d="M5 17v2M19 17v2"/></svg>
           <h3>Украшай по-своему</h3>
           <p>Расставляй мебель и декор по сетке, а затем меняй пол на деревянный настил, мрамор или мозаику и ставь новые перила.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7h.01"/><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.3-2.3L2 20"/><path d="m20 7 2 .5-2 .5"/></svg>
-          <h3>Встречай гостей</h3>
-          <p>Заглядывают бабочки, пчёлы, сова, белка и соседские кошки. Узнай, что любит каждый, — и, может быть, одна кошка у тебя поселится.</p>
         </article>
         <article class="feature">
           <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="13" rx="4.5" ry="6"/><path d="M7.6 11.5h8.8M7.6 15h8.8"/><path d="M10 7.5C8 4 4.5 4.5 4.5 7s3 3 5.6 2M14 7.5c2-3.5 5.5-3 5.5-.5s-3 3-5.6 2"/></svg>
@@ -158,36 +200,6 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="8" height="13" rx="1"/><rect x="13" y="4" width="8" height="17" rx="1"/><path d="M6 12h2M6 16h2M16 8h2M16 12h2M16 16h2"/></svg>
           <h3>Целый квартал</h3>
           <p>Копи ещё на три квартиры: каждая — новый дом, который можно заполнить растениями, и их порядок можно менять. Выбирай стиль горшков для каждого этажа и получай серебряные и золотые ободки.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v10h16V10"/><path d="M3 10l2-6h14l2 6"/><path d="M3 10c0 1.4 1 2.5 2.25 2.5S7.5 11.4 7.5 10c0 1.4 1 2.5 2.25 2.5S12 11.4 12 10c0 1.4 1 2.5 2.25 2.5S16.5 11.4 16.5 10c0 1.4 1 2.5 2.25 2.5S21 11.4 21 10"/><path d="M10 20v-4h4v4"/></svg>
-          <h3>Городок для прогулок</h3>
-          <p>Спуститесь на улицу под вашим домом. <strong>Питомник</strong>, <strong>Мебельный магазин</strong>, <strong>Рынок</strong> и <strong>Кафе</strong> открываются по ходу игры: там новые растения, мебель и гости за монеты, а ещё просьбы соседей.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3.5l6 6-8.5 8.5-6-6Z"/><path d="M6 12l-1.5 1.5a2 2 0 0 0 0 2.8l3.2 3.2a2 2 0 0 0 2.8 0L12 18"/><path d="M9.5 8.5l6 6"/></svg>
-          <h3>Сделай по-своему</h3>
-          <p>Покрась заднюю стену, выбери новую дверь или окно и подбери для дома свой цвет, крышу, навесы, ящики для цветов и гирлянды. В городке есть <strong>Магазин красок</strong> с пятью наборами, а образ балкона можно сохранить и перенести на другой.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 9.5V20h14V9.5"/><path d="M9 20v-5h6v5"/><path d="M8 4.5V3M16 4.5V3"/><path d="M6.5 6.5 5 5M17.5 6.5 19 5"/></svg>
-          <h3>Терраса на крыше</h3>
-          <p>Когда в доме пять этажей, построй наверху большую солнечную террасу с баком для воды, перголой, ульями и стрижами, которые кружат над ней.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14.5A7.5 7.5 0 1 1 9.5 5a6 6 0 0 0 9.5 9.5Z"/><path d="M17 3v3"/><path d="M15.5 4.5h3"/></svg>
-          <h3>Под ночным небом</h3>
-          <p>Нажми на падающую звезду, чтобы загадать желание, и не пропусти звездопад в конце лета. Поставь латунный телескоп — и найдёшь двенадцать созвездий для страницы «<strong>Ночное небо</strong>» в альбоме. Три ночных набора в городе: «<strong>Сад лунного света</strong>», декор «<strong>Звёздный свет</strong>» и «<strong>Ночные гости</strong>» — светлячки, ночная бабочка-луна и летучая мышь.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12.0" cy="4.8" r="2.1"/><circle cx="15.0" cy="7.0" r="2.1"/><circle cx="13.9" cy="10.6" r="2.1"/><circle cx="10.1" cy="10.6" r="2.1"/><circle cx="9.0" cy="7.0" r="2.1"/><circle cx="12" cy="8" r="1.2"/><path d="M12 12.5V21"/><path d="M12 18c0-2 1.6-3.5 4-3.5 0 2-1.6 3.5-4 3.5Z"/></svg>
-          <h3><strong>Набор «Цветение»</strong></h3>
-          <p>Одна необязательная покупка, которая поддерживает игру: редкие растения, уголок теплицы, новая плитка, перила и горшки, а ещё семья крапивников. Всё остальное бесплатно, а монеты никогда не продаются.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M3 21h14"/><path d="M8 3c-.8 1 .8 2 0 3M12 3c-.8 1 .8 2 0 3"/></svg>
-          <h3><strong>Набор «Чайный сад»</strong></h3>
-          <p>Второй необязательный набор: японский клён, мох и азалии, каменный фонарь, бамбуковый водосток, низкий чайный столик, грабленый гравий и пара журавлей на рассвете.</p>
         </article>
         <article class="feature">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9.5" r="3.2"/><path d="M5.5 8.2h13"/><path d="M8.6 8.2a3.4 3.4 0 0 1 6.8 0"/><path d="M5.5 20c0-3.6 2.8-5.8 6.5-5.8s6.5 2.2 6.5 5.8"/></svg>
@@ -216,6 +228,51 @@
     </div>
   </section>
 
+  <section id="packs" class="section alt">
+    <div class="wrap">
+      <h2 class="section-title">Дополнительные наборы</h2>
+      <p class="section-lead">Вся игра бесплатна. Два необязательных набора с разовой оплатой добавляют новые растения и поддерживают игру.</p>
+      <div class="pack-grid">
+        <article class="pack">
+          <img src="../img/pack-bloom.jpg" alt="" loading="lazy" width="900" height="900">
+          <div class="pack-text">
+            <h3><strong>Набор «Цветение»</strong></h3>
+            <p class="pack-once">Разовая покупка · US$2.99</p>
+            <p>Одна необязательная покупка, которая поддерживает игру: редкие растения, уголок теплицы, новая плитка, перила и горшки, а ещё семья крапивников. Всё остальное бесплатно, а монеты никогда не продаются.</p>
+          </div>
+        </article>
+        <article class="pack">
+          <img src="../img/pack-tea.jpg" alt="" loading="lazy" width="900" height="900">
+          <div class="pack-text">
+            <h3><strong>Набор «Чайный сад»</strong></h3>
+            <p class="pack-once">Разовая покупка · US$2.99</p>
+            <p>Второй необязательный набор: японский клён, мох и азалии, каменный фонарь, бамбуковый водосток, низкий чайный столик, грабленый гравий и пара журавлей на рассвете.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="whats-new" class="section">
+    <div class="wrap news">
+      <div class="news-head">
+        <p class="eyebrow">Что нового</p>
+        <h2>Под ночным небом</h2>
+        <p class="news-version">Версия 1.5</p>
+        <a class="follow" href="https://www.instagram.com/balconybloomgame/" target="_blank" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.4" cy="6.6" r="1.1"/></svg>Мы в Instagram</a>
+      </div>
+      <ul class="news-list">
+        <li>В ясные ночи падают звёзды. Коснись одной и загадай желание, а в конце лета жди звездопада.</li>
+        <li>Латунный телескоп: найди двенадцать созвездий, по три в каждом сезоне. Они появятся на новой странице альбома «Ночное небо».</li>
+        <li>Три ночных набора в городе: «Сад лунного света» с цветами, которые раскрываются в темноте; «Звёздный свет» с банками со светлячками и лампой-луной, которая повторяет фазы луны; и «Ночные гости»: светлячки, павлиноглазка луна и летучая мышь.</li>
+        <li>«Звёздный свет» — колыбельная музыкальной шкатулки. Выбери её в настройках.</li>
+        <li>Следующий момент в саду: необязательный обратный отсчёт до следующего урожая, банки мёда или растения, которое хочет пить, на экране блокировки и в Dynamic Island (iPhone). Включи его в настройках.</li>
+        <li>Четвёртая квартира, и теперь квартиры можно менять местами.</li>
+        <li>Три новых достижения.</li>
+      </ul>
+    </div>
+  </section>
+
   <section id="devices" class="section">
     <div class="wrap">
       <h2 class="section-title">Создано для iPhone и iPad</h2>
@@ -224,10 +281,6 @@
         <figure class="device">
           <img src="../img/ru/ipad-balcony.jpg" alt="Balcony Bloom на iPad" loading="lazy" width="1100" height="1466">
           <figcaption><strong>iPad</strong>Балкон побольше и больше окрестностей.</figcaption>
-        </figure>
-        <figure class="device phone">
-          <img src="../img/ru/iphone-balcony.jpg" alt="Balcony Bloom на iPhone" loading="lazy" width="660" height="1434">
-          <figcaption><strong>iPhone</strong>Помещается в пару свободных минут.</figcaption>
         </figure>
       </div>
       <div class="duo">
@@ -288,9 +341,28 @@
   </section>
 
   <section id="support" class="section">
-    <div class="wrap support-inner">
-      <h2 class="section-title">Вопросы или идеи?</h2>
-      <p class="section-lead">Прочитай <a href="support.html">частые вопросы</a> или <a href="https://github.com/ehcrea/balconybloom-site/issues">создай issue</a>, чтобы сообщить об ошибке или предложить идею.</p>
+    <div class="wrap faq-teaser">
+      <h2 class="section-title">Частые вопросы</h2>
+      <div class="faq-list">
+        <details class="faq"><summary>Растут ли растения, когда приложение закрыто?</summary><p>Да, до одних реальных суток. Игровой день длится один реальный час, а время года — три часа.</p></details>
+        <details class="faq"><summary>Растение стало коричневым. Оно погибло?</summary><p>Нет. Растения никогда не погибают. Без воды растение вянет и перестаёт расти. Нажми на него, затем на «<strong>Полить</strong>» — со временем оно восстановится.</p></details>
+        <details class="faq"><summary>Как привлечь гостей?</summary><p>Сделай балкон уютным с помощью мебели и декора. Каждый гость любит своё; в разделе «<strong>Гостевая книга</strong>» есть подсказка для каждого, кого ты ещё не встречал.</p></details>
+        <details class="faq"><summary>Где сохраняется прогресс?</summary><p>На вашем устройстве. Если включена синхронизация iCloud, то и в вашем личном аккаунте iCloud. Без синхронизации при удалении приложения балкон тоже удаляется.</p></details>
+      </div>
+      <p class="section-lead"><a href="support.html">Все вопросы →</a></p>
+      <p class="section-lead small">Прочитай <a href="support.html">частые вопросы</a> или <a href="https://github.com/ehcrea/balconybloom-site/issues">создай issue</a>, чтобы сообщить об ошибке или предложить идею.</p>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap cta-inner">
+      <img src="../icon.png" alt="" width="96" height="96">
+      <h2>Пусть твой балкон расцветёт</h2>
+      <p>Бесплатно в App Store для iPhone и iPad. Без рекламы, без аккаунта, без спешки.</p>
+      <a class="store-btn" href="https://apps.apple.com/app/id6823035711" rel="noopener" aria-label="Загрузите в App Store">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.6 2.18-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.41 1.2-2.47-.03-.01-2.3-.88-2.28-3.52zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.93.58-2.55 1.31-.56.64-1.05 1.68-.92 2.67.97.08 1.96-.49 2.57-1.22z"/></svg>
+        <span><small>Загрузите в</small>App Store</span>
+      </a>
     </div>
   </section>
 </main>
@@ -315,6 +387,14 @@
   document.querySelectorAll('.lang-menu a').forEach(function (a) {
     a.addEventListener('click', function () { try { localStorage.setItem('balconybloom-lang', a.dataset.lang); } catch (e) {} });
   });
+</script>
+<script>
+  (function () {
+    var v = document.getElementById('gameplay');
+    if (!v || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    v.preload = 'auto'; v.autoplay = true;
+    var p = v.play(); if (p && p.catch) p.catch(function () {});
+  })();
 </script>
 </body>
 </html>

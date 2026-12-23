@@ -21,6 +21,7 @@
   <link rel="alternate" hreflang="pl" href="https://balconybloom.ehcrea.com/pl/privacy.html">
   <link rel="alternate" hreflang="x-default" href="https://balconybloom.ehcrea.com/privacy.html">
   <link rel="stylesheet" href="../style.css">
+
 </head>
 <body>
 <main class="page">
@@ -98,6 +99,14 @@
   // Remember a language the visitor picks, so the English home page stops suggesting another one.
   document.querySelectorAll('.lang-menu a').forEach(function (a) {
     a.addEventListener('click', function () { try { localStorage.setItem('balconybloom-lang', a.dataset.lang); } catch (e) {} });
+  });
+</script>
+<script>
+  // A link to one question (support.html#q4) opens it; opening a question puts its link in the address bar.
+  function openFromHash() { var d = location.hash && document.getElementById(location.hash.slice(1)); if (d && d.tagName === 'DETAILS') { d.open = true; d.scrollIntoView({block: 'start'}); } }
+  window.addEventListener('hashchange', openFromHash); openFromHash();
+  document.querySelectorAll('details.faq').forEach(function (d) {
+    d.addEventListener('toggle', function () { if (d.open && d.id) history.replaceState(null, '', '#' + d.id); });
   });
 </script>
 </body>

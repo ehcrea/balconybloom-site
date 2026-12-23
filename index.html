@@ -59,11 +59,11 @@
 
 <header class="topbar">
   <div class="wrap topbar-inner">
-    <a class="brand" href="index.html"><img src="icon.png" alt="">Balcony Bloom</a>
+    <a class="brand" href="index.html"><img src="icon.png" alt=""><span class="brand-name">Balcony Bloom</span></a>
     <div class="topbar-end">
       <nav class="topnav">
         <a href="#features">Features</a>
-        <a href="#devices">Devices</a>
+        <a href="#whats-new">What's new</a>
         <a href="#requirements">Requirements</a>
         <a href="support.html">Support</a>
       </nav>
@@ -87,6 +87,7 @@
         <li><a href="pl/index.html" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li>
         </ul>
       </details>
+      <a class="get-btn" href="https://apps.apple.com/app/id6823035711" rel="noopener"><span class="get-long">Get the app</span><span class="get-short">App Store</span></a>
     </div>
   </div>
 </header>
@@ -95,6 +96,7 @@
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="hero-text">
+        <a class="new-badge" href="#whats-new"><span>New in 1.5</span>Under the night sky <span aria-hidden="true">→</span></a>
         <p class="eyebrow">For iPhone and iPad</p>
         <h1>A cozy balcony garden that grows while you're away.</h1>
         <p class="lead">Plant herbs, flowers and fruit, decorate your balcony, follow the seasons and welcome feathered and furry visitors. A little calm for every day.</p>
@@ -108,7 +110,9 @@
       </div>
       <div class="hero-art" aria-hidden="true">
         <img class="art-ipad" src="img/ipad-balcony.jpg" alt="" width="1100" height="1466">
-        <img class="art-phone" src="img/iphone-night.jpg" alt="" width="660" height="1434">
+        <video class="art-phone" id="gameplay" muted loop playsinline preload="none" poster="img/gameplay-poster.jpg" width="540" height="1170" aria-label="Gameplay video: planting, watering and harvesting on a summer balcony">
+          <source src="img/gameplay.mp4" type="video/mp4">
+        </video>
       </div>
     </div>
   </section>
@@ -127,6 +131,49 @@
     <div class="wrap">
       <h2 class="section-title">Small balcony, lots to grow</h2>
       <p class="section-lead">Everything you need for a calm daily ritual, and nothing that rushes you.</p>
+      <div class="tour">
+        <article class="tour-row">
+          <img src="img/tour-guests.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7h.01"/><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.3-2.3L2 20"/><path d="m20 7 2 .5-2 .5"/></svg>
+            <h3>Meet your visitors</h3>
+            <p>Butterflies, bees, an owl, a squirrel and the neighbor's cats drop by. Figure out what each one likes, and one cat might move in.</p>
+          </div>
+        </article>
+        <article class="tour-row">
+          <img src="img/tour-town.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v10h16V10"/><path d="M3 10l2-6h14l2 6"/><path d="M3 10c0 1.4 1 2.5 2.25 2.5S7.5 11.4 7.5 10c0 1.4 1 2.5 2.25 2.5S12 11.4 12 10c0 1.4 1 2.5 2.25 2.5S16.5 11.4 16.5 10c0 1.4 1 2.5 2.25 2.5S21 11.4 21 10"/><path d="M10 20v-4h4v4"/></svg>
+            <h3>A town to explore</h3>
+            <p>Walk down to the street below your building. The <strong>Nursery</strong>, <strong>Furniture Shop</strong>, <strong>Market</strong> and <strong>Café</strong> open as you play, with new plants, furniture and guests to unlock for coins, and neighbors' requests to fill.</p>
+          </div>
+        </article>
+        <article class="tour-row">
+          <img src="img/tour-makeover.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3.5l6 6-8.5 8.5-6-6Z"/><path d="M6 12l-1.5 1.5a2 2 0 0 0 0 2.8l3.2 3.2a2 2 0 0 0 2.8 0L12 18"/><path d="M9.5 8.5l6 6"/></svg>
+            <h3>Make it yours</h3>
+            <p>Paint the back wall, choose a new door or window, and give your building its own colour, roof, awnings, window boxes and string lights. The <strong>Paint Shop</strong> in town has five packs of finishes, and you can save a look and use it on another balcony.</p>
+          </div>
+        </article>
+        <article class="tour-row">
+          <img src="img/tour-rooftop.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 9.5V20h14V9.5"/><path d="M9 20v-5h6v5"/><path d="M8 4.5V3M16 4.5V3"/><path d="M6.5 6.5 5 5M17.5 6.5 19 5"/></svg>
+            <h3>A roof terrace</h3>
+            <p>Once a building has five floors, build a big, sunny roof terrace on top, with a water tank, a pergola, beehives and swifts circling overhead.</p>
+          </div>
+        </article>
+        <article class="tour-row">
+          <img src="img/tour-night.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14.5A7.5 7.5 0 1 1 9.5 5a6 6 0 0 0 9.5 9.5Z"/><path d="M17 3v3"/><path d="M15.5 4.5h3"/></svg>
+            <h3>Under the night sky</h3>
+            <p>Tap a shooting star to make a wish, and watch for the meteor shower at the end of summer. With a <strong>Brass Telescope</strong> you can find twelve constellations for the <strong>Night sky</strong> page of your album. Three night packs in town bring the <strong>Moonlight Garden</strong>, <strong>Starlight</strong> decor and <strong>Night visitors</strong>: fireflies, a luna moth and a bat.</p>
+          </div>
+        </article>
+      </div>
+      <h3 class="more-title">And there's more</h3>
       <div class="feature-grid">
         <article class="feature">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20v-8"/><path d="M12 12c0-4 3-7 8-7 0 5-3 7-8 7Z"/><path d="M12 14c0-3-2.5-5-7-5 0 4 2.5 5 7 5Z"/></svg>
@@ -142,11 +189,6 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3"/><path d="M2 12a2 2 0 0 1 4 0v2h12v-2a2 2 0 0 1 4 0v5H2Z"/><path d="M5 17v2M19 17v2"/></svg>
           <h3>Decorate your way</h3>
           <p>Place furniture and decor on a tile grid, then switch to a wooden deck, marble or mosaic floor and a new railing.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7h.01"/><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.3-2.3L2 20"/><path d="m20 7 2 .5-2 .5"/></svg>
-          <h3>Meet your visitors</h3>
-          <p>Butterflies, bees, an owl, a squirrel and the neighbor's cats drop by. Figure out what each one likes, and one cat might move in.</p>
         </article>
         <article class="feature">
           <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="13" rx="4.5" ry="6"/><path d="M7.6 11.5h8.8M7.6 15h8.8"/><path d="M10 7.5C8 4 4.5 4.5 4.5 7s3 3 5.6 2M14 7.5c2-3.5 5.5-3 5.5-.5s-3 3-5.6 2"/></svg>
@@ -172,36 +214,6 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="8" height="13" rx="1"/><rect x="13" y="4" width="8" height="17" rx="1"/><path d="M6 12h2M6 16h2M16 8h2M16 12h2M16 16h2"/></svg>
           <h3>A whole neighborhood</h3>
           <p>Save up for up to three more apartments, each a new building to fill, and put them in any order you like. Give every floor its own pot style and earn silver and golden rims.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v10h16V10"/><path d="M3 10l2-6h14l2 6"/><path d="M3 10c0 1.4 1 2.5 2.25 2.5S7.5 11.4 7.5 10c0 1.4 1 2.5 2.25 2.5S12 11.4 12 10c0 1.4 1 2.5 2.25 2.5S16.5 11.4 16.5 10c0 1.4 1 2.5 2.25 2.5S21 11.4 21 10"/><path d="M10 20v-4h4v4"/></svg>
-          <h3>A town to explore</h3>
-          <p>Walk down to the street below your building. The <strong>Nursery</strong>, <strong>Furniture Shop</strong>, <strong>Market</strong> and <strong>Café</strong> open as you play, with new plants, furniture and guests to unlock for coins, and neighbors' requests to fill.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3.5l6 6-8.5 8.5-6-6Z"/><path d="M6 12l-1.5 1.5a2 2 0 0 0 0 2.8l3.2 3.2a2 2 0 0 0 2.8 0L12 18"/><path d="M9.5 8.5l6 6"/></svg>
-          <h3>Make it yours</h3>
-          <p>Paint the back wall, choose a new door or window, and give your building its own colour, roof, awnings, window boxes and string lights. The <strong>Paint Shop</strong> in town has five packs of finishes, and you can save a look and use it on another balcony.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 9.5V20h14V9.5"/><path d="M9 20v-5h6v5"/><path d="M8 4.5V3M16 4.5V3"/><path d="M6.5 6.5 5 5M17.5 6.5 19 5"/></svg>
-          <h3>A roof terrace</h3>
-          <p>Once a building has five floors, build a big, sunny roof terrace on top, with a water tank, a pergola, beehives and swifts circling overhead.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14.5A7.5 7.5 0 1 1 9.5 5a6 6 0 0 0 9.5 9.5Z"/><path d="M17 3v3"/><path d="M15.5 4.5h3"/></svg>
-          <h3>Under the night sky</h3>
-          <p>Tap a shooting star to make a wish, and watch for the meteor shower at the end of summer. With a <strong>Brass Telescope</strong> you can find twelve constellations for the <strong>Night sky</strong> page of your album. Three night packs in town bring the <strong>Moonlight Garden</strong>, <strong>Starlight</strong> decor and <strong>Night visitors</strong>: fireflies, a luna moth and a bat.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12.0" cy="4.8" r="2.1"/><circle cx="15.0" cy="7.0" r="2.1"/><circle cx="13.9" cy="10.6" r="2.1"/><circle cx="10.1" cy="10.6" r="2.1"/><circle cx="9.0" cy="7.0" r="2.1"/><circle cx="12" cy="8" r="1.2"/><path d="M12 12.5V21"/><path d="M12 18c0-2 1.6-3.5 4-3.5 0 2-1.6 3.5-4 3.5Z"/></svg>
-          <h3><strong>Bloom Pack</strong></h3>
-          <p>One optional purchase that supports the game: rare plants, a greenhouse corner, new tiles, railing and pots, and a family of wrens. Everything else is free, and coins are never for sale.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M3 21h14"/><path d="M8 3c-.8 1 .8 2 0 3M12 3c-.8 1 .8 2 0 3"/></svg>
-          <h3><strong>Tea Garden Pack</strong></h3>
-          <p>A second optional pack: a Japanese maple, moss and azaleas, a stone lantern, a bamboo water spout, a low tea table, raked gravel and a pair of cranes at dawn.</p>
         </article>
         <article class="feature">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9.5" r="3.2"/><path d="M5.5 8.2h13"/><path d="M8.6 8.2a3.4 3.4 0 0 1 6.8 0"/><path d="M5.5 20c0-3.6 2.8-5.8 6.5-5.8s6.5 2.2 6.5 5.8"/></svg>
@@ -230,6 +242,51 @@
     </div>
   </section>
 
+  <section id="packs" class="section alt">
+    <div class="wrap">
+      <h2 class="section-title">Optional packs</h2>
+      <p class="section-lead">The whole game is free to play. Two optional one-time packs add more to grow and help support the game.</p>
+      <div class="pack-grid">
+        <article class="pack">
+          <img src="img/pack-bloom.jpg" alt="" loading="lazy" width="900" height="900">
+          <div class="pack-text">
+            <h3><strong>Bloom Pack</strong></h3>
+            <p class="pack-once">One-time purchase · US$2.99</p>
+            <p>One optional purchase that supports the game: rare plants, a greenhouse corner, new tiles, railing and pots, and a family of wrens. Everything else is free, and coins are never for sale.</p>
+          </div>
+        </article>
+        <article class="pack">
+          <img src="img/pack-tea.jpg" alt="" loading="lazy" width="900" height="900">
+          <div class="pack-text">
+            <h3><strong>Tea Garden Pack</strong></h3>
+            <p class="pack-once">One-time purchase · US$2.99</p>
+            <p>A second optional pack: a Japanese maple, moss and azaleas, a stone lantern, a bamboo water spout, a low tea table, raked gravel and a pair of cranes at dawn.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="whats-new" class="section">
+    <div class="wrap news">
+      <div class="news-head">
+        <p class="eyebrow">What's new</p>
+        <h2>Under the night sky</h2>
+        <p class="news-version">Version 1.5</p>
+        <a class="follow" href="https://www.instagram.com/balconybloomgame/" target="_blank" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.4" cy="6.6" r="1.1"/></svg>Follow along on Instagram</a>
+      </div>
+      <ul class="news-list">
+        <li>Shooting stars cross clear nights. Tap one to make a wish, and look out for the meteor shower at the end of summer.</li>
+        <li>Brass Telescope: find twelve constellations, three each season. They go on a new Night sky page in the album.</li>
+        <li>Three night packs in town: the Moonlight Garden, with flowers that open after dark; Starlight, with firefly jars and a moon lamp that follows the moon's phases; and Night visitors: fireflies, a luna moth and a bat.</li>
+        <li>Starlight, a music-box lullaby. Choose it in Settings.</li>
+        <li>Next garden moment: an optional countdown to the next harvest, honey jar or thirsty plant, on the Lock Screen and in the Dynamic Island (iPhone). Turn it on in Settings.</li>
+        <li>A fourth apartment, and you can now reorder your apartments.</li>
+        <li>Three new achievements.</li>
+      </ul>
+    </div>
+  </section>
+
   <section id="devices" class="section">
     <div class="wrap">
       <h2 class="section-title">Made for iPhone and iPad</h2>
@@ -238,10 +295,6 @@
         <figure class="device">
           <img src="img/ipad-balcony.jpg" alt="Balcony Bloom on iPad" loading="lazy" width="1100" height="1466">
           <figcaption><strong>iPad</strong>A bigger balcony and more of the neighborhood.</figcaption>
-        </figure>
-        <figure class="device phone">
-          <img src="img/iphone-balcony.jpg" alt="Balcony Bloom on iPhone" loading="lazy" width="660" height="1434">
-          <figcaption><strong>iPhone</strong>Fits in a few spare minutes.</figcaption>
         </figure>
       </div>
       <div class="duo">
@@ -302,9 +355,28 @@
   </section>
 
   <section id="support" class="section">
-    <div class="wrap support-inner">
-      <h2 class="section-title">Questions or ideas?</h2>
-      <p class="section-lead">Read the <a href="support.html">frequently asked questions</a>, or <a href="https://github.com/ehcrea/balconybloom-site/issues">open an issue</a> to report a bug or suggest an idea.</p>
+    <div class="wrap faq-teaser">
+      <h2 class="section-title">Popular questions</h2>
+      <div class="faq-list">
+        <details class="faq"><summary>Do plants grow while the app is closed?</summary><p>Yes, for up to one real day. A game day lasts one real hour, and a season lasts three hours.</p></details>
+        <details class="faq"><summary>My plant looks brown. Is it dead?</summary><p>No. Plants never die. A plant that runs out of water wilts and stops growing. Tap it, then tap <strong>Water</strong>, and it recovers over time.</p></details>
+        <details class="faq"><summary>How do I get visitors?</summary><p>Make your balcony cozy with furniture and decor. Each guest likes something different; the <strong>Guest book</strong> has a hint for every guest you haven't met yet.</p></details>
+        <details class="faq"><summary>Where is my progress saved?</summary><p>On your device. With iCloud sync on, it is also kept in your own iCloud account. Without sync, deleting the app deletes your balcony.</p></details>
+      </div>
+      <p class="section-lead"><a href="support.html">See all questions →</a></p>
+      <p class="section-lead small">Read the <a href="support.html">frequently asked questions</a>, or <a href="https://github.com/ehcrea/balconybloom-site/issues">open an issue</a> to report a bug or suggest an idea.</p>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap cta-inner">
+      <img src="icon.png" alt="" width="96" height="96">
+      <h2>Let your balcony bloom</h2>
+      <p>Free on the App Store for iPhone and iPad. No ads, no account, no rush.</p>
+      <a class="store-btn" href="https://apps.apple.com/app/id6823035711" rel="noopener" aria-label="Download on the App Store">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.6 2.18-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.41 1.2-2.47-.03-.01-2.3-.88-2.28-3.52zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.93.58-2.55 1.31-.56.64-1.05 1.68-.92 2.67.97.08 1.96-.49 2.57-1.22z"/></svg>
+        <span><small>Download on the</small>App Store</span>
+      </a>
     </div>
   </section>
 </main>
@@ -329,6 +401,14 @@
   document.querySelectorAll('.lang-menu a').forEach(function (a) {
     a.addEventListener('click', function () { try { localStorage.setItem('balconybloom-lang', a.dataset.lang); } catch (e) {} });
   });
+</script>
+<script>
+  (function () {
+    var v = document.getElementById('gameplay');
+    if (!v || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    v.preload = 'auto'; v.autoplay = true;
+    var p = v.play(); if (p && p.catch) p.catch(function () {});
+  })();
 </script>
 </body>
 </html>

@@ -84,3 +84,92 @@ a.store-btn:focus-visible { outline: 3px solid var(--green); outline-offset: 3px
 .privacy-band h2 { font-size: 24px; margin-bottom: 4px; }
 .privacy-band p { margin: 0; color: var(--muted); }
 .support-inner { text-align: center; }
+
+/* Small download button in the top bar */
+.get-btn { display: inline-flex; align-items: center; padding: 8px 16px; border-radius: 999px; background: var(--green); color: #fff; font-weight: 600; font-size: 15px; text-decoration: none; white-space: nowrap; transition: background .15s; }
+.get-btn:hover { background: var(--green-deep); }
+@media (prefers-color-scheme: dark) { .get-btn { color: #0d1a12; } }
+@media (max-width: 420px) { .get-btn { padding: 7px 12px; font-size: 14px; } }
+
+/* "New in 1.5" badge above the hero title */
+.new-badge { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 18px; padding: 5px 14px 5px 5px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); color: var(--ink); font-size: 14px; font-weight: 500; text-decoration: none; box-shadow: 0 6px 18px -12px rgba(20,50,25,.4); }
+.new-badge span:first-child { background: var(--sun); color: #3a2a05; border-radius: 999px; padding: 2px 10px; font-weight: 700; font-size: 13px; }
+.new-badge:hover { border-color: var(--green); }
+
+/* The phone in the hero plays the gameplay video */
+video.art-phone { position: absolute; left: 0; bottom: -12px; width: 38%; height: auto; aspect-ratio: 540 / 1170; object-fit: cover; background: #2d5a33; }
+
+/* Picture tour: big screenshots next to their story, alternating sides */
+.tour { display: grid; gap: 28px; margin-top: 40px; }
+.tour-row { display: grid; grid-template-columns: minmax(0, 240px) minmax(0, 1fr); gap: 56px; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: 28px; padding: 28px 64px; overflow: hidden; }
+.tour-row:nth-child(even) { grid-template-columns: minmax(0, 1fr) minmax(0, 240px); }
+.tour-row:nth-child(even) img { order: 2; }
+.tour-row img { width: 100%; border-radius: 26px; box-shadow: 0 24px 50px -26px rgba(20,50,25,.55); border: 5px solid #111; }
+.tour-text svg { width: 38px; height: 38px; fill: none; stroke: var(--green); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.tour-text h3 { font-size: clamp(26px, 3vw, 34px); margin: 12px 0 12px; }
+.tour-text p { margin: 0; color: var(--muted); font-size: 18px; max-width: 30em; }
+@media (max-width: 760px) {
+  .tour-row, .tour-row:nth-child(even) { grid-template-columns: minmax(0, 1fr); padding: 24px; gap: 22px; }
+  .tour-row:nth-child(even) img { order: 0; }
+  .tour-row img { max-width: 240px; margin: 0 auto; }
+}
+.more-title { text-align: center; font-size: clamp(24px, 3vw, 30px); margin: 64px 0 0; }
+
+/* Optional packs with their artwork */
+.pack-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; margin-top: 36px; }
+@media (max-width: 760px) { .pack-grid { grid-template-columns: minmax(0, 1fr); } }
+.pack { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; overflow: hidden; display: flex; flex-direction: column; }
+.pack img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.pack-text { padding: 22px 24px 26px; }
+.pack-text h3 { font-size: 24px; }
+.pack-once { margin: 4px 0 10px; color: var(--green-deep); font-weight: 600; font-size: 15px; }
+.pack-text p:last-child { margin: 0; color: var(--muted); }
+
+/* What's new */
+.news { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 40px; background: linear-gradient(135deg, #1d2b4a, #2c2350); color: #eef1fb; border-radius: 30px; padding: 44px; position: relative; overflow: hidden; }
+.news::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .7;
+  background-image: radial-gradient(1.5px 1.5px at 12% 20%, #fff, transparent), radial-gradient(1px 1px at 30% 70%, #fff, transparent), radial-gradient(1.5px 1.5px at 22% 88%, #fff, transparent), radial-gradient(1px 1px at 8% 55%, #fff, transparent), radial-gradient(2px 2px at 36% 38%, #ffe9a8, transparent), radial-gradient(1px 1px at 92% 12%, #fff, transparent), radial-gradient(1.5px 1.5px at 70% 92%, #fff, transparent); }
+.news > * { position: relative; }
+.news .eyebrow { color: var(--sun); }
+.news h2 { font-size: clamp(30px, 4vw, 44px); color: #fff; }
+.news-version { margin: 8px 0 22px; color: #b9c0dc; }
+.news-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
+.news-list li { padding-left: 26px; position: relative; color: #dfe3f3; font-size: 16px; }
+.news-list li::before { content: "✦"; position: absolute; left: 0; top: 0; color: var(--sun); }
+.follow { display: inline-flex; align-items: center; gap: 8px; color: #fff; font-weight: 600; text-decoration: none; border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: 8px 16px; font-size: 15px; }
+.follow:hover { background: rgba(255,255,255,.1); }
+.follow svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; }
+@media (max-width: 760px) { .news { grid-template-columns: minmax(0, 1fr); padding: 30px 24px; gap: 18px; } }
+
+/* Devices: the iPad alone */
+.device-row { grid-template-columns: minmax(0, 1fr); max-width: 640px; margin-inline: auto; }
+
+/* Popular questions on the home page */
+.faq-teaser { max-width: 760px; }
+.faq-teaser .section-lead a { font-weight: 600; }
+.section-lead.small { font-size: 15px; margin-top: 6px; }
+
+/* Closing call to action */
+.cta-band { padding: 72px 0 80px; background: radial-gradient(120% 120% at 50% 0%, var(--sage), var(--bg) 70%); }
+.cta-inner { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.cta-inner img { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 18px 40px -18px rgba(20,50,25,.6); }
+.cta-inner h2 { font-size: clamp(30px, 4vw, 44px); margin-top: 8px; }
+.cta-inner p { margin: 0 0 10px; color: var(--muted); max-width: 32em; }
+
+/* A soft tint per tour row, like the light of each place */
+.tour-row:nth-child(1) { background: linear-gradient(120deg, var(--surface) 45%, color-mix(in srgb, #f2b544 16%, var(--surface))); }
+.tour-row:nth-child(2) { background: linear-gradient(240deg, var(--surface) 45%, color-mix(in srgb, #7fb6e6 18%, var(--surface))); }
+.tour-row:nth-child(3) { background: linear-gradient(120deg, var(--surface) 45%, color-mix(in srgb, #c2643b 13%, var(--surface))); }
+.tour-row:nth-child(4) { background: linear-gradient(240deg, var(--surface) 45%, color-mix(in srgb, #3a9a56 15%, var(--surface))); }
+.tour-row:nth-child(5) { background: linear-gradient(120deg, var(--surface) 40%, color-mix(in srgb, #3b3a7a 20%, var(--surface))); }
+
+/* Narrow screens: the top bar keeps the icon, the language menu and a short "App Store" button */
+.get-short { display: none; }
+@media (max-width: 560px) {
+  .brand-name { display: none; }
+  .get-long { display: none; }
+  .get-short { display: inline; }
+  .topbar-end { gap: 10px; }
+  .new-badge { font-size: 13px; }
+}
+.new-badge span:first-child { white-space: nowrap; }

@@ -45,11 +45,11 @@
 
 <header class="topbar">
   <div class="wrap topbar-inner">
-    <a class="brand" href="index.html"><img src="../icon.png" alt="">Balcony Bloom</a>
+    <a class="brand" href="index.html"><img src="../icon.png" alt=""><span class="brand-name">Balcony Bloom</span></a>
     <div class="topbar-end">
       <nav class="topnav">
         <a href="#features">기능</a>
-        <a href="#devices">기기</a>
+        <a href="#whats-new">새로운 소식</a>
         <a href="#requirements">요구 사항</a>
         <a href="support.html">지원</a>
       </nav>
@@ -73,6 +73,7 @@
         <li><a href="../pl/index.html" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li>
         </ul>
       </details>
+      <a class="get-btn" href="https://apps.apple.com/app/id6823035711" rel="noopener"><span class="get-long">앱 받기</span><span class="get-short">App Store</span></a>
     </div>
   </div>
 </header>
@@ -81,6 +82,7 @@
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="hero-text">
+        <a class="new-badge" href="#whats-new"><span>1.5 버전 새 기능</span>밤하늘 아래에서 <span aria-hidden="true">→</span></a>
         <p class="eyebrow">iPhone 및 iPad용</p>
         <h1>자리를 비운 동안에도 자라는 아늑한 발코니 정원.</h1>
         <p class="lead">허브와 꽃, 과일을 심고, 발코니를 꾸미고, 계절을 따라가며 깃털 달린 손님과 털복숭이 손님을 맞이하세요. 매일을 위한 작은 휴식.</p>
@@ -94,7 +96,9 @@
       </div>
       <div class="hero-art" aria-hidden="true">
         <img class="art-ipad" src="../img/ko/ipad-balcony.jpg" alt="" width="1100" height="1466">
-        <img class="art-phone" src="../img/ko/iphone-night.jpg" alt="" width="660" height="1434">
+        <video class="art-phone" id="gameplay" muted loop playsinline preload="none" poster="../img/gameplay-poster.jpg" width="540" height="1170" aria-label="게임 영상: 여름 발코니에서 심고, 물 주고, 수확하기">
+          <source src="../img/gameplay.mp4" type="video/mp4">
+        </video>
       </div>
     </div>
   </section>
@@ -113,6 +117,49 @@
     <div class="wrap">
       <h2 class="section-title">작은 발코니, 키울 게 가득</h2>
       <p class="section-lead">편안한 하루 루틴에 필요한 건 다 있고, 재촉하는 건 하나도 없어요.</p>
+      <div class="tour">
+        <article class="tour-row">
+          <img src="../img/ko/tour-guests.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7h.01"/><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.3-2.3L2 20"/><path d="m20 7 2 .5-2 .5"/></svg>
+            <h3>손님과의 만남</h3>
+            <p>나비, 꿀벌, 부엉이, 다람쥐, 이웃집 고양이들이 놀러 와요. 각자 좋아하는 걸 알아내면 고양이가 이사 올지도 몰라요.</p>
+          </div>
+        </article>
+        <article class="tour-row">
+          <img src="../img/ko/tour-town.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v10h16V10"/><path d="M3 10l2-6h14l2 6"/><path d="M3 10c0 1.4 1 2.5 2.25 2.5S7.5 11.4 7.5 10c0 1.4 1 2.5 2.25 2.5S12 11.4 12 10c0 1.4 1 2.5 2.25 2.5S16.5 11.4 16.5 10c0 1.4 1 2.5 2.25 2.5S21 11.4 21 10"/><path d="M10 20v-4h4v4"/></svg>
+            <h3>둘러볼 마을</h3>
+            <p>건물 아래 거리로 내려가 보세요. <strong>화원</strong>, <strong>가구점</strong>, <strong>시장</strong>, <strong>카페</strong>가 플레이할수록 열리고, 코인으로 새 식물과 가구, 손님을 열 수 있어요. 이웃의 부탁도 들어주세요.</p>
+          </div>
+        </article>
+        <article class="tour-row">
+          <img src="../img/ko/tour-makeover.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3.5l6 6-8.5 8.5-6-6Z"/><path d="M6 12l-1.5 1.5a2 2 0 0 0 0 2.8l3.2 3.2a2 2 0 0 0 2.8 0L12 18"/><path d="M9.5 8.5l6 6"/></svg>
+            <h3>나만의 공간</h3>
+            <p>뒷벽을 칠하고 새 문이나 창을 고르고, 건물에도 나만의 색, 지붕, 차양, 창가 화분, 전구 줄을 더해 보세요. 마을의 <strong>페인트 가게</strong>에는 팩이 다섯 가지 있고, 스타일을 저장해 다른 발코니에도 쓸 수 있어요.</p>
+          </div>
+        </article>
+        <article class="tour-row">
+          <img src="../img/ko/tour-rooftop.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 9.5V20h14V9.5"/><path d="M9 20v-5h6v5"/><path d="M8 4.5V3M16 4.5V3"/><path d="M6.5 6.5 5 5M17.5 6.5 19 5"/></svg>
+            <h3>옥상 테라스</h3>
+            <p>건물이 5층이 되면 꼭대기에 햇살 가득한 넓은 옥상 테라스를 지어요. 물탱크와 퍼걸러, 벌통이 있고 하늘엔 칼새가 날아다녀요.</p>
+          </div>
+        </article>
+        <article class="tour-row">
+          <img src="../img/ko/tour-night.jpg" alt="" loading="lazy" width="506" height="1100">
+          <div class="tour-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14.5A7.5 7.5 0 1 1 9.5 5a6 6 0 0 0 9.5 9.5Z"/><path d="M17 3v3"/><path d="M15.5 4.5h3"/></svg>
+            <h3>밤하늘 아래에서</h3>
+            <p>별똥별을 탭해 소원을 빌고, 여름이 끝날 무렵의 유성우도 놓치지 마세요. <strong>황동 망원경</strong>로 앨범의 <strong>밤하늘</strong> 페이지에 별자리 열두 개를 모을 수 있어요. 마을의 밤 팩 세 가지로 <strong>달빛 정원</strong>, <strong>별빛</strong> 장식, 그리고 반딧불이·긴꼬리산누에나방·박쥐가 찾아오는 <strong>밤손님</strong>를 만나요.</p>
+          </div>
+        </article>
+      </div>
+      <h3 class="more-title">그리고 더 있어요</h3>
       <div class="feature-grid">
         <article class="feature">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20v-8"/><path d="M12 12c0-4 3-7 8-7 0 5-3 7-8 7Z"/><path d="M12 14c0-3-2.5-5-7-5 0 4 2.5 5 7 5Z"/></svg>
@@ -128,11 +175,6 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3"/><path d="M2 12a2 2 0 0 1 4 0v2h12v-2a2 2 0 0 1 4 0v5H2Z"/><path d="M5 17v2M19 17v2"/></svg>
           <h3>내 마음대로 꾸미기</h3>
           <p>가구와 장식을 격자에 배치하고, 바닥을 나무 데크·대리석·모자이크로, 난간도 새것으로 바꿔 보세요.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7h.01"/><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.3-2.3L2 20"/><path d="m20 7 2 .5-2 .5"/></svg>
-          <h3>손님과의 만남</h3>
-          <p>나비, 꿀벌, 부엉이, 다람쥐, 이웃집 고양이들이 놀러 와요. 각자 좋아하는 걸 알아내면 고양이가 이사 올지도 몰라요.</p>
         </article>
         <article class="feature">
           <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="13" rx="4.5" ry="6"/><path d="M7.6 11.5h8.8M7.6 15h8.8"/><path d="M10 7.5C8 4 4.5 4.5 4.5 7s3 3 5.6 2M14 7.5c2-3.5 5.5-3 5.5-.5s-3 3-5.6 2"/></svg>
@@ -158,36 +200,6 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="8" height="13" rx="1"/><rect x="13" y="4" width="8" height="17" rx="1"/><path d="M6 12h2M6 16h2M16 8h2M16 12h2M16 16h2"/></svg>
           <h3>동네 전체</h3>
           <p>코인을 모아 집을 최대 세 채 더 마련하세요. 집마다 식물로 채울 새 건물이 생기고, 순서도 마음대로 바꿀 수 있어요. 층마다 화분 스타일을 고르고 은색·금색 테두리를 얻으세요.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v10h16V10"/><path d="M3 10l2-6h14l2 6"/><path d="M3 10c0 1.4 1 2.5 2.25 2.5S7.5 11.4 7.5 10c0 1.4 1 2.5 2.25 2.5S12 11.4 12 10c0 1.4 1 2.5 2.25 2.5S16.5 11.4 16.5 10c0 1.4 1 2.5 2.25 2.5S21 11.4 21 10"/><path d="M10 20v-4h4v4"/></svg>
-          <h3>둘러볼 마을</h3>
-          <p>건물 아래 거리로 내려가 보세요. <strong>화원</strong>, <strong>가구점</strong>, <strong>시장</strong>, <strong>카페</strong>가 플레이할수록 열리고, 코인으로 새 식물과 가구, 손님을 열 수 있어요. 이웃의 부탁도 들어주세요.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3.5l6 6-8.5 8.5-6-6Z"/><path d="M6 12l-1.5 1.5a2 2 0 0 0 0 2.8l3.2 3.2a2 2 0 0 0 2.8 0L12 18"/><path d="M9.5 8.5l6 6"/></svg>
-          <h3>나만의 공간</h3>
-          <p>뒷벽을 칠하고 새 문이나 창을 고르고, 건물에도 나만의 색, 지붕, 차양, 창가 화분, 전구 줄을 더해 보세요. 마을의 <strong>페인트 가게</strong>에는 팩이 다섯 가지 있고, 스타일을 저장해 다른 발코니에도 쓸 수 있어요.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 9.5V20h14V9.5"/><path d="M9 20v-5h6v5"/><path d="M8 4.5V3M16 4.5V3"/><path d="M6.5 6.5 5 5M17.5 6.5 19 5"/></svg>
-          <h3>옥상 테라스</h3>
-          <p>건물이 5층이 되면 꼭대기에 햇살 가득한 넓은 옥상 테라스를 지어요. 물탱크와 퍼걸러, 벌통이 있고 하늘엔 칼새가 날아다녀요.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14.5A7.5 7.5 0 1 1 9.5 5a6 6 0 0 0 9.5 9.5Z"/><path d="M17 3v3"/><path d="M15.5 4.5h3"/></svg>
-          <h3>밤하늘 아래에서</h3>
-          <p>별똥별을 탭해 소원을 빌고, 여름이 끝날 무렵의 유성우도 놓치지 마세요. <strong>황동 망원경</strong>로 앨범의 <strong>밤하늘</strong> 페이지에 별자리 열두 개를 모을 수 있어요. 마을의 밤 팩 세 가지로 <strong>달빛 정원</strong>, <strong>별빛</strong> 장식, 그리고 반딧불이·긴꼬리산누에나방·박쥐가 찾아오는 <strong>밤손님</strong>를 만나요.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12.0" cy="4.8" r="2.1"/><circle cx="15.0" cy="7.0" r="2.1"/><circle cx="13.9" cy="10.6" r="2.1"/><circle cx="10.1" cy="10.6" r="2.1"/><circle cx="9.0" cy="7.0" r="2.1"/><circle cx="12" cy="8" r="1.2"/><path d="M12 12.5V21"/><path d="M12 18c0-2 1.6-3.5 4-3.5 0 2-1.6 3.5-4 3.5Z"/></svg>
-          <h3><strong>블룸 팩</strong></h3>
-          <p>게임을 응원하는 선택형 구입 하나: 희귀한 식물, 온실 코너, 새 타일과 난간, 화분, 그리고 굴뚝새 가족. 나머지는 모두 무료이고, 코인은 절대 팔지 않아요.</p>
-        </article>
-        <article class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M3 21h14"/><path d="M8 3c-.8 1 .8 2 0 3M12 3c-.8 1 .8 2 0 3"/></svg>
-          <h3><strong>다정원 팩</strong></h3>
-          <p>두 번째 선택 팩: 일본 단풍, 이끼와 진달래, 석등, 대나무 물받이, 낮은 찻상, 갈퀴로 고른 자갈, 그리고 새벽에 찾아오는 두루미 한 쌍.</p>
         </article>
         <article class="feature">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9.5" r="3.2"/><path d="M5.5 8.2h13"/><path d="M8.6 8.2a3.4 3.4 0 0 1 6.8 0"/><path d="M5.5 20c0-3.6 2.8-5.8 6.5-5.8s6.5 2.2 6.5 5.8"/></svg>
@@ -216,6 +228,51 @@
     </div>
   </section>
 
+  <section id="packs" class="section alt">
+    <div class="wrap">
+      <h2 class="section-title">선택 팩</h2>
+      <p class="section-lead">게임 전체를 무료로 즐길 수 있어요. 한 번만 구매하는 선택 팩 두 가지로 키울 거리가 늘고 게임도 응원할 수 있어요.</p>
+      <div class="pack-grid">
+        <article class="pack">
+          <img src="../img/pack-bloom.jpg" alt="" loading="lazy" width="900" height="900">
+          <div class="pack-text">
+            <h3><strong>블룸 팩</strong></h3>
+            <p class="pack-once">1회 구매 · US$2.99</p>
+            <p>게임을 응원하는 선택형 구입 하나: 희귀한 식물, 온실 코너, 새 타일과 난간, 화분, 그리고 굴뚝새 가족. 나머지는 모두 무료이고, 코인은 절대 팔지 않아요.</p>
+          </div>
+        </article>
+        <article class="pack">
+          <img src="../img/pack-tea.jpg" alt="" loading="lazy" width="900" height="900">
+          <div class="pack-text">
+            <h3><strong>다정원 팩</strong></h3>
+            <p class="pack-once">1회 구매 · US$2.99</p>
+            <p>두 번째 선택 팩: 일본 단풍, 이끼와 진달래, 석등, 대나무 물받이, 낮은 찻상, 갈퀴로 고른 자갈, 그리고 새벽에 찾아오는 두루미 한 쌍.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="whats-new" class="section">
+    <div class="wrap news">
+      <div class="news-head">
+        <p class="eyebrow">새로운 소식</p>
+        <h2>밤하늘 아래에서</h2>
+        <p class="news-version">버전 1.5</p>
+        <a class="follow" href="https://www.instagram.com/balconybloomgame/" target="_blank" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.4" cy="6.6" r="1.1"/></svg>Instagram에서 팔로우</a>
+      </div>
+      <ul class="news-list">
+        <li>맑은 밤에는 별똥별이 떨어져요. 하나를 탭해 소원을 빌고, 여름이 끝날 무렵엔 유성우도 기다려 보세요.</li>
+        <li>황동 망원경: 계절마다 3개씩, 별자리 12개를 찾아보세요. 찾은 별자리는 앨범의 새 '밤하늘' 페이지에 모여요.</li>
+        <li>마을에 밤 팩 세 가지: 어두워지면 피어나는 꽃이 가득한 달빛 정원, 반딧불이 병과 달의 위상을 따라 바뀌는 달 램프가 있는 별빛, 그리고 반딧불이, 긴꼬리산누에나방, 박쥐가 찾아오는 밤손님.</li>
+        <li>'별빛', 오르골 자장가. 설정에서 고를 수 있어요.</li>
+        <li>다음 정원 순간: 다음 수확, 꿀단지, 목마른 식물까지 남은 시간을 잠금 화면과 Dynamic Island에 보여 주는 선택 기능이에요(iPhone). 설정에서 켜세요.</li>
+        <li>네 번째 집이 생겼고, 이제 집 순서를 바꿀 수 있어요.</li>
+        <li>새 도전 과제 3개.</li>
+      </ul>
+    </div>
+  </section>
+
   <section id="devices" class="section">
     <div class="wrap">
       <h2 class="section-title">iPhone과 iPad를 위해</h2>
@@ -224,10 +281,6 @@
         <figure class="device">
           <img src="../img/ko/ipad-balcony.jpg" alt="iPad의 Balcony Bloom" loading="lazy" width="1100" height="1466">
           <figcaption><strong>iPad</strong>더 넓은 발코니와 더 넓은 동네.</figcaption>
-        </figure>
-        <figure class="device phone">
-          <img src="../img/ko/iphone-balcony.jpg" alt="iPhone의 Balcony Bloom" loading="lazy" width="660" height="1434">
-          <figcaption><strong>iPhone</strong>잠깐의 틈새 시간에 딱.</figcaption>
         </figure>
       </div>
       <div class="duo">
@@ -288,9 +341,28 @@
   </section>
 
   <section id="support" class="section">
-    <div class="wrap support-inner">
-      <h2 class="section-title">질문이나 아이디어가 있나요?</h2>
-      <p class="section-lead"><a href="support.html">자주 묻는 질문</a>을 읽거나, 버그 신고나 아이디어 제안은 <a href="https://github.com/ehcrea/balconybloom-site/issues">이슈를 열어</a> 주세요.</p>
+    <div class="wrap faq-teaser">
+      <h2 class="section-title">자주 묻는 질문</h2>
+      <div class="faq-list">
+        <details class="faq"><summary>앱을 닫아도 식물이 자라나요?</summary><p>네, 실제 하루까지 자라요. 게임 속 하루는 실제 1시간, 한 계절은 3시간이에요.</p></details>
+        <details class="faq"><summary>식물이 갈색이 됐어요. 죽은 건가요?</summary><p>아니요. 식물은 절대 죽지 않아요. 물이 떨어지면 시들고 성장이 멈춰요. 식물을 탭한 다음 '<strong>물 주기</strong>'를 탭하면 서서히 회복돼요.</p></details>
+        <details class="faq"><summary>손님은 어떻게 오나요?</summary><p>가구와 장식으로 발코니를 아늑하게 만드세요. 손님마다 좋아하는 게 달라요. '<strong>방명록</strong>'에 아직 못 만난 손님의 힌트가 있어요.</p></details>
+        <details class="faq"><summary>진행 상황은 어디에 저장되나요?</summary><p>기기에 저장돼요. iCloud 동기화를 켜면 내 iCloud 계정에도 보관돼요. 동기화를 끄면 앱을 삭제할 때 발코니도 함께 삭제돼요.</p></details>
+      </div>
+      <p class="section-lead"><a href="support.html">모든 질문 보기 →</a></p>
+      <p class="section-lead small"><a href="support.html">자주 묻는 질문</a>을 읽거나, 버그 신고나 아이디어 제안은 <a href="https://github.com/ehcrea/balconybloom-site/issues">이슈를 열어</a> 주세요.</p>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap cta-inner">
+      <img src="../icon.png" alt="" width="96" height="96">
+      <h2>발코니에 꽃을 피워 보세요</h2>
+      <p>iPhone과 iPad용 App Store에서 무료. 광고도, 계정도, 재촉도 없어요.</p>
+      <a class="store-btn" href="https://apps.apple.com/app/id6823035711" rel="noopener" aria-label="다운로드: App Store">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.6 2.18-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.41 1.2-2.47-.03-.01-2.3-.88-2.28-3.52zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.93.58-2.55 1.31-.56.64-1.05 1.68-.92 2.67.97.08 1.96-.49 2.57-1.22z"/></svg>
+        <span><small>다운로드:</small>App Store</span>
+      </a>
     </div>
   </section>
 </main>
@@ -315,6 +387,14 @@
   document.querySelectorAll('.lang-menu a').forEach(function (a) {
     a.addEventListener('click', function () { try { localStorage.setItem('balconybloom-lang', a.dataset.lang); } catch (e) {} });
   });
+</script>
+<script>
+  (function () {
+    var v = document.getElementById('gameplay');
+    if (!v || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    v.preload = 'auto'; v.autoplay = true;
+    var p = v.play(); if (p && p.catch) p.catch(function () {});
+  })();
 </script>
 </body>
 </html>

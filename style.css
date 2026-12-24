@@ -1,14 +1,18 @@
 /* Shared by every page: tokens, top bar, language menu, footer. Support and privacy pages use only this file. */
 :root {
-  --bg: #f4f7ef; --surface: #ffffff; --ink: #1f2a22; --muted: #5b675e; --line: #dfe6da;
-  --green: #3a9a56; --green-deep: #2b7a43; --sage: #e4efdf; --clay: #c2643b; --sun: #f2b544;
+  /* Warm daylight on a wooden balcony: cream, terracotta, leaf green and sun. */
+  --bg: #fbf6ec; --surface: #fffdf8; --ink: #2b241c; --muted: #6c6153; --line: #ece2d1;
+  --green: #3f8f4f; --green-deep: #2d6f3c; --sage: #f3ecdd; --clay: #c8693f; --sun: #f2b544;
   --display: "Fredoka", ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
   --body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --shadow: 0 24px 50px -26px rgba(70, 45, 20, .45);
 }
 @media (prefers-color-scheme: dark) {
+  /* An evening on the balcony: warm dark wood and lantern light, not black. */
   :root {
-    --bg: #111a14; --surface: #19251c; --ink: #e6efe7; --muted: #9daca1; --line: #2a3a2f;
-    --green: #6bc28a; --green-deep: #8fd6a6; --sage: #20302a; --clay: #e08a62; --sun: #f0b445;
+    --bg: #17130f; --surface: #211b15; --ink: #f3ebe0; --muted: #b5a795; --line: #352b21;
+    --green: #7cc48d; --green-deep: #9bd6a8; --sage: #1c1712; --clay: #e48b62; --sun: #f2b544;
+    --shadow: 0 24px 50px -26px rgba(0, 0, 0, .7);
     color-scheme: dark;
   }
 }
